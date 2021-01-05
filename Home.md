@@ -6,7 +6,7 @@ Welcome to the management wiki!
 [팀 그라운드 룰](https://www.notion.so/kakasoo/47caac5e3f1546dc85fdb4e39671b18a)  
   
 # Specification
-[전체 구상도](https://www.notion.so/kakasoo/fbc1df60b26c4528a89b606924cda8e1)
+[전체 구상도](https://www.notion.so/kakasoo/fbc1df60b26c4528a89b606924cda8e1)  
 [FrontEnd 명세 및 기획](https://www.notion.so/kakasoo/FrontEnd-2754ff944dd54b73adbdc5a645372e2e)  
 [BackEnd 명세 및 기획](https://www.notion.so/kakasoo/BackEnd-6d49ef1748e946f3b4d581503c270548)  
 [DB ERD 및 상세 설명](https://www.notion.so/kakasoo/DB-ERD-6ceb2a6fa42d463996bd1fbb0daf2eb5)
