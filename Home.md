@@ -2,6 +2,7 @@ Welcome to the management wiki!
 
 # Convention
 [JavaScript 기본 컨벤션](https://www.notion.so/kakasoo/8fd76d5d74cd493185b7dfcaa00a2ade)  
+[git 전략 및 컨벤션](https://www.notion.so/kakasoo/git-3ce092fa5f31457bb5236bd487e576f0)  
 [팀 그라운드 룰](https://www.notion.so/kakasoo/47caac5e3f1546dc85fdb4e39671b18a)  
   
 # Specification
